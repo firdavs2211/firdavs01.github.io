@@ -71,35 +71,3 @@ Open `assets/lang/xx.json` in any text editor. The structure is:
 }
 ```
 
-Keys must match exactly. Only edit the values (right side of `:`)
-
-## How to Replace Resume Files
-
-1. Place your PDF files in `assets/resume/`
-2. Name them: `CV-English.pdf`, `CV-Russian.pdf`, `CV-Tajik.pdf`
-3. The download modal links to these automatically
-
-## How to Change Default Language
-
-In `i18n.js`, change: `const DEFAULT_LANG = 'en';` to your preferred language code.
-
-## Deployment
-
-```bash
-git init
-git add .
-git commit -m "Portfolio website with multilingual support"
-git branch -M main
-git remote add origin https://github.com/Fedia-2211/fedia-2211.github.io.git
-git push -u origin main
-```
-
-Enable GitHub Pages: Settings → Pages → Branch: main → Save
-
-## Custom Domain
-
-Add DNS A records pointing to GitHub Pages IPs, then set custom domain in repo settings.
-
-## License
-
-MIT
