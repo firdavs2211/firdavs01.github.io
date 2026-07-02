@@ -38,36 +38,3 @@ portfolio/
 └── README.md
 ```
 
-## How Language Switching Works
-
-1. `i18n.js` loads on page start
-2. Checks localStorage for saved language preference
-3. Falls back to browser language, then English
-4. Fetches the JSON translation file (`assets/lang/xx.json`)
-5. Walks the DOM looking for `data-i18n`, `data-i18n-html`, `data-i18n-placeholder` attributes
-6. Replaces text content with translated values
-7. Language switcher dropdown in the navbar lets users switch instantly
-
-## How to Add a Fourth Language
-
-1. Copy `assets/lang/en.json` → `assets/lang/xx.json`
-2. Translate all values in the new JSON file
-3. Open `i18n.js` and add to the `LANGUAGES` array:
-   ```js
-   { code: 'xx', label: 'Language Name', flag: '🏳️' },
-   ```
-4. Add the CV file: `assets/resume/CV-Newlanguage.pdf`
-5. Add download option in the `buildResumeModal()` function in `i18n.js`
-
-## How to Edit Translations
-
-Open `assets/lang/xx.json` in any text editor. The structure is:
-
-```json
-{
-  "section_name": {
-    "key": "Translated text here"
-  }
-}
-```
-
